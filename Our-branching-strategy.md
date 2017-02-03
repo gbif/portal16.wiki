@@ -9,3 +9,4 @@ I am introducing a branching strategy here for us to implement in our daily deve
 
 Below is an example workflow illustrates how it works.
 
+![Branching strategy graphics](/gbif/portal16/wiki/img/branching_strategy.png)
